@@ -12,7 +12,7 @@ The framework is validated using a dataset comprising 389 matched sub-sized and 
 - [**Machine Learning Models**](ML_Models/): Contains notebooks for training ML models to correlate sub-sized to full-sized Charpy impact properties. Models include Random Forest, Gaussian Process Regression (GPR), Neural Networks (NN), Gradient Boosting, Extreme Gradient Boosting (XGBoost), Categorical Boosting (CatBoost), and Light Gradient Boosting Machine (LightGBM).
 - [**Data Preprocessing**](Data_Preprocessing/): Contains notebooks for projecting sub-sized temperature and absorbed energy data into corresponding full-sized values, and for cleaning the dataset and converting categorical data into numerical values. The preprocessed and transformed data are saved into Excel files used for model training.
 - [**Analytical Correlation Methods**](Analytical_Correlation_Models/): Notebooks implementing analytical methods for correlating sub-sized and full-sized USE and DBTT Charpy properties. 
-- [**SHAP Analysis**](SHAP_analysis/): Notebooks for performing feature importance analysis using the SHAP method. 
+- [**SHAP Analysis**](SHAP_Analysis/): Notebooks for performing feature importance analysis using the SHAP method. 
 - [**Uncertainty Quantification**](Uncertainty_Quantification/): Notebooks for uncertainty quantification analysis presented in Section 4.4. 
 - [**Figures**](Figures/): Contains code for reproducing the figures in the article. <br>
 
