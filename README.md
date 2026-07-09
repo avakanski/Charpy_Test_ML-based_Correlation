@@ -1,5 +1,7 @@
 # Machine Learning-based Correlation of Charpy Impact Properties Between Sub-sized and Standard-sized Specimens for Nuclear Structural Materials
 
+[![Scientific Reports](https://img.shields.io/badge/Scientific_Reports-10.1038/s41598--026--47605--4-blue.svg)](https://doi.org/10.1038/s41598-026-47605-4)
+
 **Authors: Yugandhar Kasala Sreenivasulu, Isshu Lee, John W. Merickel, Yalei Tang, Rongjie Song, Joshua E. Rittenhouse, Aleksandar Vakanski, Fei Xu**
 
 Reliable correlation of Charpy impact test results between sub-sized and full-sized specimens is essential for structural integrity assessments, particularly in nuclear applications where spatial constraints and limited material volume restrict specimen size. Although standards such as ASTM A370 and BS 7910 provide guidance on conversion methodologies, as well as numerous analytical correlation methods have been proposed in prior works, these approaches generally have limited accuracy and their applicability is often constrained to specific materials, treatment conditions, and specimen geometries. 
@@ -29,6 +31,20 @@ torch 2.0.1
 
 ## ▶️ Use
 The codes are provided as Jupyter Notebook files. To reproduce the results, run the .ipynb files. 
+
+## 📖 Citation
+If you use the codes or the methods in your work, please cite the following <a href="https://doi.org/10.1038/s41598-026-47605-4">article</a>:
+
+    @ARTICLE{KasalaSreenivasulu2026,
+    TITLE={Machine learning-based correlation of Charpy impact properties between sub-sized and standard-sized specimens for nuclear structural materials},
+    AUTHOR={Kasala Sreenivasulu, Yugandhar and Lee, Isshu and Merickel, John W. and Tang, Yalei and Song, Rongjie and Rittenhouse, Joshua E. and Vakanski, Aleksandar and Xu, Fei},
+    JOURNAL = {Scientific Reports},
+    YEAR = {2026},
+    VOLUME = {16},
+    ARTICLE NUMBER = {16202},
+    URL = {https://doi.org/10.1038/s41598-026-47605-4},
+    DOI = {10.1038/s41598-026-47605-4}
+    }
 
 ## 🚩 License
 <a href="LICENSE.txt">MIT License</a>
